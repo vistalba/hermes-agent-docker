@@ -2,7 +2,7 @@ FROM nousresearch/hermes-agent:v0.23.6
 
 USER root
 
-RUN apt-get update && apt-get install -y --no-install-recommends \
+RUN apt-get update && apt-get upgrade -y && apt-get install -y --no-install-recommends \
     curl \
     git \
     ffmpeg \
