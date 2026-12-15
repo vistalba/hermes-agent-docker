@@ -1,4 +1,4 @@
-FROM nousresearch/hermes-agent:v1.0.3
+FROM nousresearch/hermes-agent:v1.0.4
 
 USER root
 
